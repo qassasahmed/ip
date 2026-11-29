@@ -82,7 +82,7 @@ ax[0, 0].set_title('Original image')
 ax[0, 1].imshow(stretched_image, cmap='gray', )
 ax[0, 1].set_title('Contrast-Stretched Image')
 
-# Plot second histogram
+# Plot first histogram
 ax[1, 0].hist(image.ravel(), bins= 256, color='black')
 ax[1, 0].set_title('Histogram')
 ax[1, 0].set_xlabel('Pixel Intensity')

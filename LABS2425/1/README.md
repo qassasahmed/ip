@@ -101,7 +101,7 @@ Grayscale image Data type: float64
 ```
 
 ```python
-# Show the shape and data type of the grayscale image
+# Show the shape and data type of the RGB image
 print(f"Original image size (height, width, channels): {image.shape}")
 print(f"Original image Data type: {image.dtype}")
 ```
